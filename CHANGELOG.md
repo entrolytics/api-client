@@ -5,6 +5,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [4.0.2] - 2026-12-10
+
 ### Changed
 
 - Dependencies updated to their latest releases; built and released with pnpm 12.29.0.
@@ -49,7 +51,8 @@ All notable changes to this project are documented in this file. The format foll
 - Dependencies updated to their latest releases; the toolchain moved to tsdown, the oxc tools and
   pnpm 12.23.
 
-[Unreleased]: https://github.com/entrolytics/api-client/compare/v4.0.1...HEAD
+[Unreleased]: https://github.com/entrolytics/api-client/compare/v4.0.2...HEAD
+[4.0.2]: https://github.com/entrolytics/api-client/compare/v4.0.1...v4.0.2
 [4.0.1]: https://github.com/entrolytics/api-client/compare/v4.0.0...v4.0.1
 [4.0.0]: https://github.com/entrolytics/api-client/compare/v3.0.3...v4.0.0
 [3.0.3]: https://github.com/entrolytics/api-client/compare/v3.0.2...v3.0.3
